@@ -218,7 +218,7 @@ def check_facebook_uid(uids_input):
             )
             page = context.new_page()
 
-            page.goto("https://uid.sure-sms.com/", timeout=20000)
+            page.goto("https://dongvanfb.net/check_live_uid/", timeout=20000)
             page.wait_for_selector("textarea", timeout=8000)
 
             page.fill("textarea", uids_text)
